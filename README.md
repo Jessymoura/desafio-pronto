@@ -18,12 +18,8 @@ Também foi disponibilizado um acesso aos meus certificados por meio de um link 
 📚 O que aprendi neste desafio
 
 Durante o desenvolvimento deste portfólio, tive a oportunidade de colocar em prática e ampliar meus conhecimentos em desenvolvimento Front-end.
-
-HTML5
-Aprendi a estruturar páginas web utilizando HTML5.
-Conheci e utilizei tags semânticas, como <main>, <nav>, <h1> e <p>.
-Desenvolvi páginas interligadas por meio de links internos.
-Organizei conteúdos de maneira clara e acessível.
+HTML5 Aprendi a estruturar páginas web utilizando HTML5. Conheci e utilizei tags semânticas, como <main>, <nav>, <h1> e <p>.
+Desenvolvi páginas interligadas por meio de links internos.Organizei conteúdos de maneira clara e acessível.
 CSS3
 Aprendi a utilizar CSS para estilizar páginas web.
 Trabalhei com cores, fontes, espaçamentos e alinhamentos.
@@ -48,6 +44,5 @@ GitHub
 Google Fonts (Inter)
 💡 Principais aprendizados
 Um dos maiores aprendizados deste desafio foi compreender como estruturar um projeto web completo, conectando diferentes páginas e mantendo uma identidade visual consistente.
-
 Também pude perceber a importância da organização do código, da reutilização de estilos e da experiência de navegação para quem acessa um site.
 Além dos conhecimentos técnicos, desenvolvi mais autonomia, atenção aos detalhes, capacidade de resolver problemas e confiança para continuar aprendendo programação.
