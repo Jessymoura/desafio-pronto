@@ -54,20 +54,3 @@ Também pude perceber a importância da organização do código, da reutilizaç
 
 Além dos conhecimentos técnicos, desenvolvi mais autonomia, atenção aos detalhes, capacidade de resolver problemas e confiança para continuar aprendendo programação.
 
-🚀 Próximos passos
-
-Este portfólio representa o início da minha jornada como Desenvolvedora Front-end.
-
-Pretendo continuar aprimorando o projeto, adicionando novos trabalhos, certificados e funcionalidades conforme avanço nos estudos do Programa Trilhas.
-
-Meu objetivo é evoluir constantemente, aprender novas tecnologias e construir experiências digitais cada vez melhores.
-
-💜 Agradecimento
-
-Agradeço ao Programa Trilhas pela oportunidade de aprender, praticar e desenvolver meu primeiro portfólio.
-
-Cada desafio representa uma nova oportunidade de crescimento e aprendizado.
-
-Desenvolvido por Jessica Moura Silva
-
-Meu primeiro passo no mundo do desenvolvimento Front-end!
