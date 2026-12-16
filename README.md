@@ -1,4 +1,4 @@
-💜 Meu Primeiro Portfólio — Jessica Moura Silva
+ Meu Primeiro Portfólio — Jessica Moura Silva
 👩‍💻 Sobre o projeto
 Este projeto consiste no desenvolvimento do meu primeiro portfólio como Desenvolvedora Front-end, realizado como parte das atividades do Programa Trilhas.
 
