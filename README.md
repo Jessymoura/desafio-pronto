@@ -50,5 +50,4 @@ Google Fonts (Inter)
 Um dos maiores aprendizados deste desafio foi compreender como estruturar um projeto web completo, conectando diferentes páginas e mantendo uma identidade visual consistente.
 
 Também pude perceber a importância da organização do código, da reutilização de estilos e da experiência de navegação para quem acessa um site.
-
 Além dos conhecimentos técnicos, desenvolvi mais autonomia, atenção aos detalhes, capacidade de resolver problemas e confiança para continuar aprendendo programação.
