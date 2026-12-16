@@ -26,8 +26,7 @@ Trabalhei com cores, fontes, espaçamentos e alinhamentos.
 Utilizei CSS Grid para organizar os cards dos projetos.
 Apliquei um reset CSS para padronizar os estilos.
 Utilizei uma folha de estilos externa compartilhada entre as páginas.
-Git e GitHub
-Aprendi sobre controle de versão.
+Git e GitHub Aprendi sobre controle de versão.
 Conheci a importância de utilizar o Git para acompanhar alterações no código.
 Pratiquei a organização e publicação de projetos no GitHub.
 Compreendi como disponibilizar um repositório público para compartilhar meus trabalhos.
