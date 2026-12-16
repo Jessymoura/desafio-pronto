@@ -6,7 +6,6 @@ O objetivo foi criar uma aplicação web para apresentar minha identidade profis
 
 🎯 O que foi desenvolvido
 Foi criada uma aplicação web composta por três páginas HTML interligadas:
-
 Página Inicial (index.html): funciona como meu cartão de visitas digital, apresentando minha foto de perfil, meu nome, minha identificação como Desenvolvedora Front-end e botões de navegação para as demais seções.
 Página Sobre Mim (sobremim.html): apresenta um resumo da minha trajetória, meus interesses pela tecnologia, design e desenvolvimento Front-end, além dos meus objetivos profissionais.
 Página de Projetos (projetos.html): apresenta meus trabalhos em uma grade de cards, organizados para facilitar a visualização e o acesso aos projetos desenvolvidos.
