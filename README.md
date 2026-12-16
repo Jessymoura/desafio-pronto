@@ -11,7 +11,27 @@ Página Sobre Mim (sobremim.html): apresenta um resumo da minha trajetória, meu
 Página de Projetos (projetos.html): apresenta meus trabalhos em uma grade de cards, organizados para facilitar a visualização e o acesso aos projetos desenvolvidos.
 Também foi disponibilizado um acesso aos meus certificados por meio de um link para uma pasta no Google Drive.
 
-O que aprendi neste desafio Durante o desenvolvimento deste portfólio, tive a oportunidade de colocar em prática e ampliar meus conhecimentos em desenvolvimento Front-end.HTML5 Aprendi a estruturar páginas web utilizando HTML5. Conheci e utilizei tags semânticas, 
+O que aprendi neste desafio :
 
-como <main>, <nav>, <h1> e <p>. 
-Desenvolvi páginas interligadas por meio de links internos.Organizei conteúdos de maneira clara e acessível. CSS3 Aprendi a utilizar CSS para estilizar páginas web. Trabalhei com cores, fontes, espaçamentos e alinhamentos. Utilizei CSS Grid para organizar os cards dos projetos. Apliquei um reset CSS para padronizar os estilos. Utilizei uma folha de estilos externa compartilhada entre as páginas. Git e GitHub Aprendi sobre controle de versão. Conheci a importância de utilizar o Git para acompanhar alterações no código.Pratiquei a organização e publicação de projetos no GitHub. Compreendi como disponibilizar um repositório público para compartilhar meus trabalhos. Integração e navegaçãoAprendi a criar links entre páginas do mesmo projeto. 
+Durante o desenvolvimento deste portfólio, tive a oportunidade de colocar em prática e ampliar meus conhecimentos em desenvolvimento Front-end.HTML5 Aprendi a estruturar páginas web utilizando HTML5.
+
+Desenvolvi páginas interligadas por meio de links internos.Organizei conteúdos de maneira clara e acessível. CSS3 Aprendi a utilizar CSS para estilizar páginas web. Trabalhei com cores, fontes, espaçamentos e alinhamentos. Utilizei CSS Grid para organizar os cards dos projetos. Apliquei um reset CSS para padronizar os estilos.
+
+Utilizei uma folha de estilos externa compartilhada entre as páginas. Git e GitHub Aprendi sobre controle de versão. Conheci a importância de utilizar o Git para acompanhar alterações no código.Pratiquei a organização e publicação de projetos no GitHub. Compreendi como disponibilizar um repositório público para compartilhar meus trabalhos. Integração e navegaçãoAprendi a criar links entre páginas do mesmo projeto. 
+
+
+Tecnologias utilizadas:
+
+HTML5
+CSS3
+Git
+GitHub
+Google Fonts (Inter)
+
+ Principais aprendizados
+ 
+Um dos maiores aprendizados deste desafio foi compreender como estruturar um projeto web completo, conectando diferentes páginas e mantendo uma identidade visual consistente.
+
+Também pude perceber a importância da organização do código, da reutilização de estilos e da experiência de navegação para quem acessa um site.
+
+Além dos conhecimentos técnicos, desenvolvi mais autonomia, atenção aos detalhes, capacidade de resolver problemas e confiança para continuar aprendendo programação
