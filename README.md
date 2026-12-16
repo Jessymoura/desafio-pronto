@@ -1,6 +1,5 @@
 💜 Meu Primeiro Portfólio — Jessica Moura Silva
 👩‍💻 Sobre o projeto
-
 Este projeto consiste no desenvolvimento do meu primeiro portfólio como Desenvolvedora Front-end, realizado como parte das atividades do Programa Trilhas.
 
 O objetivo foi criar uma aplicação web para apresentar minha identidade profissional, minha trajetória de aprendizado, meus projetos e certificados, colocando em prática os conhecimentos adquiridos durante os estudos de desenvolvimento web.
@@ -14,6 +13,7 @@ Página de Projetos (projetos.html): apresenta meus trabalhos em uma grade de ca
 Também foi disponibilizado um acesso aos meus certificados por meio de um link para uma pasta no Google Drive.
 
 O que aprendi neste desafio
+
 Durante o desenvolvimento deste portfólio, tive a oportunidade de colocar em prática e ampliar meus conhecimentos em desenvolvimento Front-end.HTML5 Aprendi a estruturar páginas web utilizando HTML5. Conheci e utilizei tags semânticas, como <main>, <nav>, <h1> e <p>. Desenvolvi páginas interligadas por meio de links internos.Organizei conteúdos de maneira clara e acessível.
 CSS3 Aprendi a utilizar CSS para estilizar páginas web. Trabalhei com cores, fontes, espaçamentos e alinhamentos. Utilizei CSS Grid para organizar os cards dos projetos. Apliquei um reset CSS para padronizar os estilos. Utilizei uma folha de estilos externa compartilhada entre as páginas. 
 Git e GitHub Aprendi sobre controle de versão. Conheci a importância de utilizar o Git para acompanhar alterações no código.
